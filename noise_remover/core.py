@@ -3,7 +3,6 @@ from __future__ import annotations
 import json
 import math
 import os
-import shutil
 import subprocess
 import tempfile
 from dataclasses import dataclass
@@ -102,8 +101,8 @@ class Denoiser:
         if not bypass:
             progress(0, "Loading DeepFilterNet3 (first run downloads model weights)…")
             self.load()
-        import torch
-        from df.enhance import enhance
+            import torch
+            from df.enhance import enhance
 
         chunk = 20 * SAMPLE_RATE
         context = SAMPLE_RATE

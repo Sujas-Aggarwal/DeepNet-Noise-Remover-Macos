@@ -27,3 +27,4 @@ include = ["noise_remover*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["model: real DeepFilterNet inference (opt-in)"]
